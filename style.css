@@ -86,7 +86,15 @@ a:focus-visible {
 }
 
 .marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-weight: 750;
+}
+
+.marca img {
+  width: 56px;   /* tamaño del logo de arriba */
+  border-radius: 6px;
 }
 
 .menu-enlaces {
@@ -203,6 +211,27 @@ h1 {
   color: var(--gris);
 }
 
+/* ========== CON QUÉ TRABAJO ========== */
+.herramientas {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.herramientas dl {
+  margin-top: 28px;
+}
+
+.herramientas dt {
+  font-weight: 700;
+}
+
+.herramientas dd {
+  margin: 0 0 18px;
+  color: var(--gris);
+}
+
 /* ========== CÓMO TRABAJAMOS ========== */
 .pasos {
   display: grid;
@@ -273,6 +302,10 @@ h1 {
     font-size: 16px;
   }
 
+  .marca img {
+    width: 44px;
+  }
+
   .menu-enlaces a[href="#servicios"] {
     display: none;
   }
@@ -280,6 +313,7 @@ h1 {
   .portada-contenido,
   .proyecto,
   .servicios,
+  .herramientas,
   .pasos,
   .sobre-mi {
     grid-template-columns: 1fr;
