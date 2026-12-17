@@ -1,14 +1,131 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tobías Monsalvo | Desarrollador web</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Lo que sale en la pestaña del navegador y en Google -->
+  <title>Tobías Monsalvo, páginas web para negocios</title>
+  <meta name="description" content="Hago páginas web para negocios: tus servicios, precios y WhatsApp en un solo enlace.">
+
+  <!-- La letra de la página (se llama Archivo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+
+  <link rel="icon" href="logo.jpg">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Tobías Monsalvo</h1>
-  <p>Creo páginas web para negocios y emprendedores.</p>
-  <a class="boton" href="https://wa.me/573166500979">Escríbeme por WhatsApp</a>   
+
+  <!-- ========== PORTADA ========== -->
+  <header class="portada">
+    <nav class="menu">
+      <a class="marca" href="#inicio">Tobías Monsalvo</a>
+      <div class="menu-enlaces">
+        <a href="#trabajos">Trabajos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+
+    <div class="portada-contenido" id="inicio">
+      <div class="portada-texto">
+        <h1>Deja de mandar los precios foto por foto.</h1>
+        <p>Hago páginas web para negocios. Tus servicios, tus precios y tu WhatsApp quedan en un solo enlace.</p>
+        <a class="boton boton-blanco" href="https://wa.me/573166500979?text=Hola%20Tob%C3%ADas%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio">Cotizar por WhatsApp</a>
+      </div>
+
+      <!-- Imagen del celular -->
+      <img class="celular" src="red-exequial-celular.jpg" alt="Página de Red Exequial vista en un celular" width="750" height="1300">
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== TRABAJOS ========== -->
+    <section class="seccion" id="trabajos">
+      <h2>Trabajos</h2>
+
+      <!-- Empieza un proyecto -->
+      <article class="proyecto">
+        <img src="red-exequial.jpg" alt="Sección de mascotas de la página Red Exequial" width="786" height="590">
+        <div>
+          <h3>Red Exequial</h3>
+          <p>Página para una asesora comercial. Reúne planes familiares, servicios para mascotas, cenizarios, sedes y precios, con contacto directo por WhatsApp.</p>
+          <a class="enlace" href="https://red-exequial-2026.carrd.co/">Visitar la página</a>
+        </div>
+      </article>
+      <!-- Termina un proyecto -->
+
+      <!-- El proyecto de Jesús está escondido. Cuando te dé permiso:
+           1. guarda una captura de su página como jesus.jpg
+           2. borra la línea que dice ESCONDER y la que dice MOSTRAR -->
+
+      <!-- ESCONDER
+
+      <article class="proyecto">
+        <img src="jesus.jpg" alt="Portafolio del arquitecto Jesús Figueroa">
+        <div>
+          <h3>Jesús Figueroa, arquitecto</h3>
+          <p>Portafolio con sus proyectos, servicios y redes en un solo lugar. Organicé el contenido, escribí los textos y conecté su WhatsApp.</p>
+          <a class="enlace" href="https://jesusfigueroa.carrd.co/">Visitar la página</a>
+        </div>
+      </article>
+
+      MOSTRAR -->
+    </section>
+
+    <!-- ========== SERVICIOS ========== -->
+    <section class="seccion" id="servicios">
+      <h2>Lo que hago</h2>
+
+      <div class="servicios">
+        <div>
+          <h3>Páginas para negocios</h3>
+          <p>Servicios, precios, horario y ubicación, con un botón para que te escriban.</p>
+        </div>
+        <div>
+          <h3>Portafolios</h3>
+          <p>Tu trabajo bien presentado, para mandarlo en un enlace en vez de un montón de archivos.</p>
+        </div>
+        <div>
+          <h3>Soporte técnico</h3>
+          <p>Configuración, actualización y seguridad de computadores y celulares Android.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CÓMO TRABAJO ========== -->
+    <section class="seccion pasos">
+      <h2>Cómo trabajamos</h2>
+      <ol>
+        <li>Me cuentas qué negocio tienes y qué quieres mostrar.</li>
+        <li>Te doy un precio claro y una fecha de entrega.</li>
+        <li>Con la mitad del pago, empiezo a armar tu página.</li>
+        <li>La revisas, hacemos los ajustes y la publicamos.</li>
+      </ol>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section class="seccion sobre-mi">
+      <img src="logo.jpg" alt="Logo de Tobías Monsalvo" width="443" height="428">
+      <div>
+        <h2>Soy Tobías</h2>
+        <p>Desarrollador web en Colombia. La primera página que hice para alguien fue la de mi mamá, para que pudiera mostrar todos sus planes con un solo enlace.</p>
+        <p>Esta página está hecha con HTML y CSS, y la mantengo yo mismo.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== CONTACTO ========== -->
+  <footer class="contacto" id="contacto">
+    <h2>¿Qué quieres mostrar en tu página?</h2>
+    <a class="boton boton-verde" href="https://wa.me/573166500979?text=Hola%20Tob%C3%ADas%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio">Escribirme por WhatsApp</a>
+    <p>O al correo <a href="mailto:tobiasmonsalvo125@gmail.com">tobiasmonsalvo125@gmail.com</a></p>
+    <small>© 2026 Tobías Monsalvo Parodi</small>
+  </footer>
+
 </body>
 </html>
